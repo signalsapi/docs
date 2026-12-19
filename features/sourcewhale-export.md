@@ -62,6 +62,8 @@ The integration shows as enabled under **Settings → Integrations**, and its pa
 
 ## If it did not work
 
+See [Troubleshooting](/troubleshooting/) for problems with any integration, and [Integration stopped](/troubleshooting/integration-stopped/) if it switched itself off.
+
 - "SourceWhale rejected this API key": you probably pasted the API V2 Key. Use the team key.
 - The campaign is missing from the dropdown: it is not live in SourceWhale.
 - The integration switched itself off: the team key was regenerated. Paste the new key and enable it.

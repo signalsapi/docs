@@ -34,6 +34,6 @@ The search no longer appears in your list of searches, and your other searches a
 
 ## If it did not work
 
-If a delete is not what you wanted, you cannot restore the search. Create it again with [Create a search](/create-a-search/). Contact [Support](/support/) if the Delete button is missing or the page shows an error.
+See [Troubleshooting](/troubleshooting/) for other problems. If a delete is not what you wanted, you cannot restore the search. Create it again with [Create a search](/create-a-search/). Contact [Support](/support/) if the Delete button is missing or the page shows an error.
 
 {% include recent-changes.html %}

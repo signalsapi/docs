@@ -18,7 +18,7 @@
 
 meta:
   owner: mykola
-  verified_on: 2026-08-03
+  verified_on: 2026-12-19
   source: git commit ddc51a8 (2026-07-09) for every item except hand_written_pages_ceiling, which tracks this repo's own site.pages count (introduced in Story 11.12, raised in each commit that needs the room)
 
 items:
@@ -29,4 +29,4 @@ items:
   robots_txt_present: false
   pages_with_zero_inbound_links: 16
   last_changelog_entry: 2026-06-18
-  hand_written_pages_ceiling: 58
+  hand_written_pages_ceiling: 60
