@@ -19,3 +19,5 @@ Every capability SignalsAPI offers, organized by what you're trying to do.
 - [Find decision-makers](/features/find-decision-makers/) — set up a persona to find the right people.
 - [Bring your own people-data provider](/features/bring-your-own-people-provider/) — connect a provider for contact data.
 - [Integrations](/features/integrations/) — push new leads into your CRM or outreach tool.
+- [Export to SourceWhale](/features/sourcewhale-export/) — add leads to a live SourceWhale campaign.
+- [Delete a search](/features/delete-a-search/) — remove a search you no longer need.

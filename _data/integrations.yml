@@ -53,6 +53,16 @@ items:
     setup_steps:
       - Not documented
 
+  - name: SourceWhale
+    url: /features/sourcewhale-export/
+    credentials: SourceWhale team API key (admin-generated; not the read-only API V2 Key)
+    plan_requirement: Not documented
+    field_mapping: Job title, job link, AI field 1 and AI field 2 as campaign variables; signal in contact notes
+    setup_steps:
+      - Generate a team API key in SourceWhale under Admin, Settings
+      - Add the SourceWhale integration in SignalsAPI and paste the key
+      - Choose a live campaign and enable the integration
+
   - name: Bullhorn
     url: null
     credentials: Client ID, Client Secret, API Username, and API Password from Bullhorn support
