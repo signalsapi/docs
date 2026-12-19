@@ -46,7 +46,22 @@ Your campaign templates can use these variables:
 
 The hiring signal is also written into the contact's notes.
 
-## Choose whether emails are required
+## Why SourceWhale cannot find people
+
+SourceWhale cannot act as your people-data provider. Its public API only does these things: list your team's live campaigns, add a contact to a campaign, edit a contact, and check whether a contact is already in your team's own SourceWhale database. That check needs the person's email, phone number or LinkedIn link. No call takes a company or a job title and returns people or an email.
+
+So a SourceWhale search only covers contacts your own team has already added. The finding of decision-makers happens in your people-data provider (**Settings → People-data API key**), and SignalsAPI then sends the result to SourceWhale. See [Compare people-data providers](/features/compare-people-data-providers/) to pick one.
+
+## Which setting to choose
+
+Each search has an **Emails required** option, on by default.
+
+| Emails required | What happens | Choose it when |
+|---|---|---|
+| On | SignalsAPI spends people-data credits to get a verified email first. Only people with a verified email are exported. | You want every contact to arrive ready to email, and credits are not the constraint. |
+| Off | Uses the fewest people-data credits. Contacts with only a LinkedIn link are sent, and SourceWhale has to find the email itself. Whether it can depends on your SourceWhale plan. | You want the most contacts for the fewest credits, and your SourceWhale plan finds emails. |
+
+## What Emails required changes
 
 Each search has an **Emails required** option, on by default. With it on, a person without a verified email is dropped, and leads without one are not exported. SourceWhale also accepts contacts that have a LinkedIn URL but no email.
 
